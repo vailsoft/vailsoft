@@ -4,8 +4,8 @@ Crio ferramentas para resolver problemas práticos, principalmente nas áreas de
 
 ## 🚀 Projetos em destaque
 
-### 🎹 [Editor de ritmos Yamaha](https://github.com/vailsoft/editor_ritmos_yamaha)
-Editor gráfico em Python para criar e editar ritmos (`.sty`) de teclados Yamaha, com piano roll, prévia por MIDI e tema claro e escuro. Feito para o PSR-SX600.
+### 🎹 [Rithm Lab](https://github.com/vailsoft/RithmLabWin)
+Editor de estilos Yamaha e MIDI com piano roll, arranjo multipista e integração com o teclado PSR-SX600.
 
 ### 📺 [VLC TV Remote](https://github.com/vailsoft/VLC-TV-Remote)
 Transforma o celular em controle remoto do VLC pela rede Wi-Fi local.
