@@ -1,4 +1,4 @@
-# Olá, eu sou o vailsoft 👋
+# Olá, eu sou o Vailsoft 👋
 
 Crio ferramentas para resolver problemas práticos, principalmente nas áreas de **música, áudio e vídeo**, além de projetos web.
 
